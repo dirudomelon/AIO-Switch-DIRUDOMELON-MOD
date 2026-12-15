@@ -1,66 +1,394 @@
 {
-    "OpenLara (Classic Tomb Raider Open-source)": {
-    "url": "https://github.com/XProger/OpenLara/releases/download/latest/OpenLara_switch.zip",
-    "icon": "https://preservia.github.io/ports/icons/openlara.png"
+  "Mario Tennis Fever": {
+    "author": "",
+    "description": {
+      "es": "Puede requerir Overclock ligero en zonas exigentes y tardar unos instantes en el primer arranque. Partidos de tenis arcade con personajes del universo Mario, modo aventura, individuales o dobles y raquetas Fever con habilidades especiales."
+    }
   },
-  "Castlevania: Symphony of the Night": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/sotn.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sotn.png"
+  "Pokemon Pokopia": {
+    "author": "",
+    "description": {
+      "es": "Puede requerir Overclock ligero en zonas demandantes. Encarna a un Ditto con forma humana para reconstruir un mundo abandonado cultivando, construyendo refugios y aprendiendo habilidades de otros Pokémon."
+    }
   },
-  "Super Mario World Remastered": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smw.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smw.png"
+  "(SOLO ACTUALIZACION) 9th SEP: Grand Theft Auto V": {
+    "author": "Mojso",
+    "description": {
+      "es": "Contiene únicamente la actualización de GTA V para Nintendo Switch; requiere tener el juego base completo (50 GB)."
+    }
   },
-  "Super Mario Bros Remastered": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/smbr.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/smbx.png"
-  },
-  "Driver 2": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/Drv2.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/d2.png"
-  },
-  "Geometry Dash": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/gdash.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gdash.png"
-  },
-  "Banjo Kazooie": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/banjk.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/banjk.png"
-  },
-  "Hitman Go": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/hitmango.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/hitmango.png"
-  },
-  "Bully": {
-    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/bull.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/bull.png"
-  },
-  "Grand Theft Auto: San Andreas": {
-    "url": "https://pub-54a7fb780bd74a5c82cf34d272eac965.r2.dev/g54.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/g54.png"
-  },
-  "Grand Theft Auto: Chinatown Wars": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4CTW.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtacw.png"
-  },
-  "Grand Theft Auto: Liberty City Stories": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/GT4LCS.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/gtalcs.png"
-  },
-  "Silent Hill": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/SH.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/sh.png"
-  },
-  "Animal Crossing: Pocket Camp": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/acpc.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/acpc.png"
+  "Afro Samurai": {
+    "author": "BWDB07",
+    "description": {
+      "es": "Voces en inglés con textos en español. Acompaña a Afro en su venganza contra Justice combinando espadazos y técnicas especiales en un mundo de estética anime."
+    }
   },
   "After Burner Climax": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/abc.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/abc.png"
+    "author": "NaGaa95",
+    "description": {
+      "es": "No requiere Overclock (versión de Android). Pilota cazas reales como el F-14D o el F/A-18E en frenéticos combates aéreos arcade para frenar un ataque nuclear."
+    }
+  },
+  "Alice: Madness Returns": {
+    "author": "Adumah",
+    "description": {
+      "es": "Se recomienda Overclock ligero para mayor estabilidad. Regresa a un País de las Maravillas oscuro y retorcido mezclando plataformas, exploración y combate con armas evolutivas."
+    }
+  },
+  "American McGees Alice": {
+    "author": "Adumah",
+    "description": {
+      "es": "Tras escapar del asilo Rutledge, Alicia vuelve a un País de las Maravillas convertido en pesadilla para enfrentarse a la Reina de Corazones."
+    }
+  },
+  "Angry Birds 1": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Lanza pájaros con distintas habilidades mediante una resortera para derribar las construcciones de los cerdos calculando puntos débiles y reacciones en cadena."
+    }
+  },
+  "Angry Birds 2": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Niveles divididos en varias fases donde eliges el orden de tus aves y usas hechizos para destruir estructuras con el menor número de lanzamientos."
+    }
+  },
+  "Angry Birds Journey": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Fases cortas y coloridas en las que debes calcular rebotes y activar reacciones en cadena para despejar cada escenario en pocos tiros."
+    }
+  },
+  "Angry Birds Space": {
+    "author": "Aks796",
+    "description": {
+      "es": "Persigue a los cerdos por distintos planetas aprovechando la gravedad cero y las órbitas espaciales para recuperar los huevos robados."
+    }
+  },
+  "Angry Birds Star Wars 2": {
+    "author": "",
+    "description": {
+      "es": "Permite controlar tanto a los pájaros rebeldes como a los cerdos del bando imperial, con más de 40 personajes jugables y poderes únicos."
+    }
+  },
+  "Animal Crossing (Gamecube)": {
+    "author": "Digdat0",
+    "description": {
+      "es": "Pulsa el botón - del Joy-Con para abrir el menú de configuración (mapeo, bloqueo de FPS, etc.). La caché viene activa por defecto, por lo que el primer arranque puede tardar un poco."
+    }
+  },
+  "Animal Crossing: Pocket Camp": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Decora tu parcela y autocaravana, recolecta materiales y cumple encargos de los animales visitantes en este simulador de vida relajado."
+    }
+  },
+  "Asphalt Airborne 8": {
+    "author": "ItsDroidy06",
+    "description": {
+      "es": "Carreras arcade de alta velocidad centradas en rampas, saltos acrobáticos, giros en el aire y derrapes para recargar nitro."
+    }
+  },
+  "Bad Piggies": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Construye vehículos improvisados con ruedas, motores y ventiladores para llevar a los cerdos hasta la meta sin que se destrocen por el camino."
+    }
+  },
+  "Banjo Kazooie Nuts and bolts": {
+    "author": "ChanseyIsTheBest",
+    "description": {
+      "es": "Diseña y personaliza coches, barcos o aeronaves con más de 1.600 piezas en el taller de Mumbo para superar los retos de cada mundo."
+    }
+  },
+  "Battleblock Theater": {
+    "author": "Dashx",
+    "description": {
+      "es": "Supera pruebas de plataformas llenas de trampas y humor absurdo para rescatar a Hatty Hattington y a tus compañeros capturados por gatos gigantes."
+    }
+  },
+  "Black": {
+    "author": "Gerisson1996",
+    "description": {
+      "es": "Shooter militar en primera persona enfocado en tiroteos intensos, armas contundentes y escenarios altamente destructibles."
+    }
+  },
+  "Bloody Roar Extreme": {
+    "author": "Xsaja",
+    "description": {
+      "es": "Lucha arcade donde los combatientes se transforman en bestias en mitad del combate para desatar combos y ataques especiales devastadores."
+    }
+  },
+  "Blur": {
+    "author": "ChanseyIsTheBest",
+    "description": {
+      "es": "Conducción arcade con coches reales y potenciadores ofensivos y defensivos en pistas con hasta 20 vehículos compitiendo a la vez."
+    }
+  },
+  "Bully": {
+    "author": "Givethesourceplox",
+    "description": {
+      "es": "El arranque inicial tarda un poco y requiere Overclock ligero para estabilizar el rendimiento. Vive el curso escolar de Jimmy Hopkins en la academia Bullworth entre clases, misiones y travesuras."
+    }
+  },
+  "Burnout 3: Takedown": {
+    "author": "Antoxa2584x",
+    "description": {
+      "es": "Carreras frenéticas donde conducir al límite y embestir rivales contra el tráfico recarga el turbo y decide la victoria."
+    }
+  },
+  "Call of Duty 1 + United Offensive": {
+    "author": "",
+    "description": {
+      "es": "Incluye la campaña clásica de la Segunda Guerra Mundial junto a su expansión United Offensive con misiones en distintos frentes bélicos."
+    }
+  },
+  "Call of Duty 4: Modern Warfare": {
+    "author": "Desconocido",
+    "description": {
+      "es": "No requiere Overclock; pulsa L + R + Cruceta abajo para abrir el menú y desactivar el giroscopio. Campaña bélica moderna con operaciones tácticas e infiltración."
+    }
+  },
+  "Call of Duty: Black Ops 1": {
+    "author": "HDErick - NaGa - TheGabr0",
+    "description": {
+      "es": "Ambientado en la Guerra Fría, sigue al agente Alex Mason en operaciones encubiertas para desmantelar una conspiración soviética."
+    }
+  },
+  "Call of Duty: Black Ops 2": {
+    "author": "AlvaroEpena",
+    "description": {
+      "es": "Requiere Overclock ligero y puede tardar en cargar texturas al inicio; crea un Forwarder para campaña y otro para Multijugador/Zombis. Alterna misiones entre los años 80 y un conflicto futurista."
+    }
+  },
+  "Call of Duty: Black Ops Zombies": {
+    "author": "r4lix",
+    "description": {
+      "es": "Sobrevive a oleadas infinitas de no muertos gestionando puntos para comprar armas, ventajas y abrir nuevas zonas del mapa."
+    }
+  },
+  "Call of Duty: World at War": {
+    "author": "",
+    "description": {
+      "es": "Puede tardar unos instantes al arrancar. Campaña ambientada en la Segunda Guerra Mundial dividida entre el frente del Pacífico y el Frente Oriental."
+    }
+  },
+  "Castle of Illusion": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Recorre mundos de fantasía con Mickey Mouse saltando obstáculos y derrotando enemigos para rescatar a Minnie de la bruja Mizrabel."
+    }
+  },
+  "Castlevania: Harmony of Despair": {
+    "author": "Rashevskyv",
+    "description": {
+      "es": "Explora mapas inspirados en distintas entregas de la saga, consigue equipo y derrota al jefe de cada nivel usando varios personajes clásicos."
+    }
+  },
+  "Castlevania: Legacy of Darkness": {
+    "author": "Thorhax",
+    "description": {
+      "es": "Infíltrate en el castillo de Drácula como el hombre lobo Cornell para rescatar a su hermana Ada en una aventura 3D de acción y plataformas."
+    }
+  },
+  "Castlevania: Lords of Shadow": {
+    "author": "",
+    "description": {
+      "es": "Requiere Overclock obligatorio; pulsa - y + a la vez para ajustar gráficos. Hack and slash protagonizado por Gabriel Belmont en un mundo de fantasía oscura."
+    }
+  },
+  "Castlevania: Symphony of the Night": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Explora el castillo interconectado de Drácula controlando a Alucard, desbloqueando nuevas transformaciones, armas y pasadizos secretos."
+    }
+  },
+  "Celeste 64": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Plataformas en 3D con estética retro donde Madeline encadena saltos e impulsos precisos para explorar la montaña y recoger fresas."
+    }
+  },
+  "CloverPit": {
+    "author": "ChanseyIsTheBest",
+    "description": {
+      "es": "Omite el guardado en la nube al iniciar y espera si tarda en el primer arranque. Usa una tragaperras y combina amuletos en una celda oxidada para saldar una deuda mortal."
+    }
+  },
+  "Cold Fear": {
+    "author": "Gerisson1996",
+    "description": {
+      "es": "Survival horror a bordo de un ballenero ruso a la deriva en el estrecho de Bering, repleto de soldados hostiles y criaturas mutantes."
+    }
+  },
+  "ColorSheep": {
+    "author": "ChanseyIsTheBest",
+    "description": {
+      "es": "Combina colores para lanzar rayos mágicos y defender tu rebaño de ovejas frente a oleadas de lobos enemigos."
+    }
+  },
+  "Condemned Criminal Origins": {
+    "author": "Ipungsx",
+    "description": {
+      "es": "La primera carga puede demorarse unos momentos. Terror e investigación en primera persona con combate cuerpo a cuerpo improvisado en edificios abandonados."
+    }
+  },
+  "Conker Live and Reloaded": {
+    "author": "Bluecyborg",
+    "description": {
+      "es": "Requiere Overclock ligero; la primera carga de mundos o cinemáticas compila shaders y texturas, agilizando las siguientes partidas. Plataformas y disparos con humor irreverente."
+    }
+  },
+  "Conker's Bad Fur Day ": {
+    "author": "DomazinUS",
+    "description": {
+      "es": "Mantén pulsado el botón - del Joy-Con para abrir el menú de ajustes. Aventura de plataformas y comedia adulta cargada de parodias y situaciones absurdas."
+    }
+  },
+  "Counter Strike Source": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Requiere Overclock para mayor estabilidad e incluye acceso a servidores públicos y privados. Enfrentamientos tácticos clásicos entre terroristas y antiterroristas."
+    }
+  },
+  "Crash Twinsanity": {
+    "author": "dampestwriter",
+    "description": {
+      "es": "No requiere Overclock y permite cambiar el idioma desde los ajustes internos. Plataformas 3D con niveles abiertos donde Crash y Cortex colaboran en tándem."
+    }
   },
   "Crazy Taxi": {
-    "url": "https://github.com/alucardiio-yt/retrosw/releases/download/21.2.0/crt.zip",
-    "icon": "https://raw.githubusercontent.com/alucardiio-yt/archives-nx/main/ports-icons/crt.png"
-  }
-}
+    "author": "Delson",
+    "description": {
+      "es": "Conducción arcade frenética: recoge pasajeros, toma atajos arriesgados y llévalos a su destino antes de que se agote el cronómetro."
+    }
+  },
+  "Crazy Taxi (Dreamcast)": {
+    "author": "FurryLilmanChild",
+    "description": {
+      "es": "Port de la entrega de Dreamcast centrado en encadenar carreras rápidas, derrapes y saltos por la ciudad para maximizar la propina."
+    }
+  },
+  "Dan The Man": {
+    "author": "Hazevauks",
+    "description": {
+      "es": "Beat 'em up y plataformas de estética 16 bits donde Dan utiliza artes marciales y armas para liberar un reino oprimido."
+    }
+  },
+  "Dante's Inferno": {
+    "author": "VasilkovND",
+    "description": {
+      "es": "Actualización v1.1.0.1 (06-12-26); requiere Overclock para mantener 60 FPS la mayor parte del tiempo. Acción hack and slash a través de los nueve círculos del infierno."
+    }
+  },
+  "Dark Souls II: Scholar of the First Sin": {
+    "author": "KostinKD",
+    "description": {
+      "es": "Requiere Overclock. RPG de acción exigente en el reino de Drangleic donde gestionar la resistencia, el equipo y los patrones enemigos es vital."
+    }
+  },
+  "Dead Space Sabotage": {
+    "author": "Hazevauks",
+    "description": {
+      "es": "Terror y disparos en tercera persona en la Estación Titan, donde deberás sabotear sistemas de energía y sobrevivir al brote de Necromorphs."
+    }
+  },
+  "Deadpool": {
+    "author": "BanhMi",
+    "description": {
+      "es": "Actualizado v1.0.2 (27-11-26). Acción y humor meta-narrativo en tercera persona en el que Wade Wilson une fuerzas con los X-Men contra Mister Sinister."
+    }
+  },
+  "Def Jam: Fight For NY": {
+    "author": "R-drg",
+    "description": {
+      "es": "Lucha callejera protagonizada por artistas de hip hop combinando distintos estilos marciales y elementos interactivos del escenario."
+    }
+  },
+  "Diablo DevilutionX": {
+    "author": "Diasurgical",
+    "description": {
+      "es": "Adaptación mejorada del clásico RPG de acción en la que desciendes bajo la catedral de Tristram para derrotar a Diablo."
+    }
+  },
+  "Dishonored": {
+    "author": "Cznn999",
+    "description": {
+      "es": "El primer inicio tarda un poco y algunas texturas cargan con retraso. Sigilo y acción en primera persona en Dunwall combinando armas y poderes sobrenaturales."
+    }
+  },
+  "Disney Hercules": {
+    "author": "RetroArch",
+    "description": {
+      "es": "Pulsa - y + a la vez para configurar opciones como el modo panorámico (Widescreen). Plataformas y acción inspirados en la película de Disney."
+    }
+  },
+  "DmC: Devil May Cry": {
+    "author": "BanhMi",
+    "description": {
+      "es": "Pulsa - y + simultáneamente para abrir el menú gráfico y cambiar el idioma. Hack and slash frenético protagonizado por un Dante alternativo."
+    }
+  },
+  "Donkey Kong 64": {
+    "author": "Trinalord777",
+    "description": {
+      "es": "No requiere Overclock; pulsa - y + a la vez para abrir el menú y activar 60 FPS, trucos o mods. Plataformas 3D y recolección con cinco Kongs jugables."
+    }
+  },
+  "Downhill Domination": {
+    "author": "Unknown",
+    "description": {
+      "es": "No requiere Overclock; si cambias la calidad gráfica deberás reiniciar el juego. Descensos extremos en bicicleta combinando acrobacias y golpes contra rivales."
+    }
+  },
+  "Dr. Mario Mania": {
+    "author": "NaGaa95",
+    "description": {
+      "es": "Variante ampliada del clásico puzle de cápsulas de colores para eliminar virus, con modos adicionales y soporte para niveles personalizados."
+    }
+  },
+  "Dragon Ball: Budokai Tenkaichi 3": {
+    "author": "Alexyt2021es - Unknown Launcher",
+    "description": {
+      "es": "Requiere Overclock para ganar fluidez. Combates tridimensionales en arenas abiertas con un extenso plantel de personajes y transformaciones de Dragon Ball."
+    }
+  },
+  "Driver 2": {
+    "author": "Jamyaro",
+    "description": {
+      "es": "Por defecto usa cruceta; pulsa - y + a la vez para activar el stick analógico. Conducción, persecuciones policiales y posibilidad de bajar del coche a pie."
+    }
+  },
+  "Ducktales Remastered": {
+    "author": "Thorhax",
+    "description": {
+      "es": "Remasterización del clásico plataformas de NES donde el Tío Gilito recorre el mundo en busca de cinco tesoros legendarios."
+    }
+  },
+  "F.E.A.R": {
+    "author": "FearNX Contributors",
+    "description": {
+      "es": "Actualización v0.1.1 (29-11-26). Shooter de terror táctico en primera persona con mecánicas de cámara lenta para enfrentar a un ejército de clones."
+    }
+  },
+  "Fallout 1": {
+    "author": "Ryandeering",
+    "description": {
+      "es": "RPG postapocalíptico por turnos donde abandonas el Refugio 13 para encontrar un chip de agua antes de que se agoten las reservas de tu comunidad."
+    }
+  },
+  "Fallout 2": {
+    "author": "Ryandeering",
+    "description": {
+      "es": "Secuela ambientada 80 años después del original: recorre el Yermo en busca del dispositivo GECK para salvar a tu aldea de la sequía."
+    }
+  },
+  "Fallout 3": {
+    "author": "Yottalmoto",
+    "description": {
+      "es": "Requiere Overclock para mayor estabilidad. Explora las ruinas de Washington D. C. buscando a tu padre en un mundo abierto devastado por la guerra nuclear."
+    }
+  },
+  "Fallout New Vegas": {
+    "author": "CypherNoodle",
+    "description
